@@ -1,4 +1,5 @@
-### Migration Guide
+### Migration from Evernote to Obsidian
+I've used Evernote for about 14 years. I think it's great and probably worth the monthly fee if you want the features it offers. I have wanted to move away for a while but it took me while to find the right tool. Here are some notes I made about moving to Obsidian from Evernote and converting the notes into markdown etc.
 
 #### Use Case for Evernote to Replicate in Obsidian
 My use of Evernote is probably different from yours, so I want to outline what features I use(d) of Evernote that I am looking to recreate or improve on in Obsidian. 
